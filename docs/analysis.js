@@ -1,5 +1,5 @@
 const ANALYSIS_DATA = {
-  "generated_utc": "2026-12-01T04:25:50.079656+00:00",
+  "generated_utc": "2026-12-02T12:13:48.489168+00:00",
   "total": 1669,
   "campaign_count": 368,
   "campaign_pct": 22,
