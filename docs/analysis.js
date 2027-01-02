@@ -1,30 +1,30 @@
 const ANALYSIS_DATA = {
-  "generated_utc": "2027-01-01T21:08:48.153236+00:00",
+  "generated_utc": "2027-01-02T19:13:50.207689+00:00",
   "total": 1669,
-  "campaign_count": 369,
+  "campaign_count": 368,
   "campaign_pct": 22,
   "positions_all": {
-    "support_with_changes": 380,
+    "support_with_changes": 383,
     "unclear": 3,
-    "oppose": 524,
-    "support": 762
+    "oppose": 528,
+    "support": 755
   },
   "positions_ex_campaign": {
-    "support_with_changes": 380,
+    "support_with_changes": 383,
     "unclear": 3,
-    "oppose": 524,
-    "support": 393
+    "oppose": 528,
+    "support": 387
   },
   "categories": [
     {
       "key": "individual_other",
       "label": "Other individuals",
-      "count": 1155
+      "count": 1156
     },
     {
       "key": "railroad_labor",
       "label": "Railroad labor (write-in campaign)",
-      "count": 369
+      "count": 368
     },
     {
       "key": "individual_hobbyist",
@@ -95,31 +95,31 @@ const ANALYSIS_DATA = {
   "themes": [
     {
       "label": "Facility eligibility scope",
-      "count": 757
+      "count": 756
     },
     {
       "label": "Small business / cost",
-      "count": 732
+      "count": 731
     },
     {
       "label": "National security / threat",
-      "count": 712
+      "count": 715
     },
     {
       "label": "First Amendment / media",
-      "count": 547
+      "count": 550
     },
     {
       "label": "Privacy / surveillance",
-      "count": 400
+      "count": 399
     },
     {
       "label": "Access pathway / LAANC",
-      "count": 375
+      "count": 378
     },
     {
       "label": "Federal preemption",
-      "count": 301
+      "count": 302
     },
     {
       "label": "Transparency / publication",
@@ -127,27 +127,27 @@ const ANALYSIS_DATA = {
     },
     {
       "label": "Boundaries / altitude",
-      "count": 193
+      "count": 192
     },
     {
       "label": "Remote ID / detection gap",
-      "count": 183
+      "count": 182
     },
     {
       "label": "Contractor / owner gap",
-      "count": 179
+      "count": 178
     },
     {
       "label": "Counter-UAS / mitigation",
-      "count": 170
+      "count": 169
     },
     {
       "label": "Patchwork / no-fly zones",
-      "count": 82
+      "count": 81
     },
     {
       "label": "Overreach / withdraw",
-      "count": 74
+      "count": 75
     }
   ],
   "timeline": [
@@ -2093,16 +2093,16 @@ const ANALYSIS_DATA = {
       "url": "https://www.regulations.gov/comment/FAA-2026-4558-1211"
     },
     {
-      "id": "FAA-2026-4558-1251",
-      "org": "HUNTRAK Defense Systems, Inc.",
-      "date": "2026-07-28",
-      "url": "https://www.regulations.gov/comment/FAA-2026-4558-1251"
-    },
-    {
       "id": "FAA-2026-4558-1252",
       "org": "Aerodefense",
       "date": "2026-07-28",
       "url": "https://www.regulations.gov/comment/FAA-2026-4558-1252"
+    },
+    {
+      "id": "FAA-2026-4558-1251",
+      "org": "HUNTRAK Defense Systems, Inc.",
+      "date": "2026-07-28",
+      "url": "https://www.regulations.gov/comment/FAA-2026-4558-1251"
     },
     {
       "id": "FAA-2026-4558-1300",
@@ -2141,16 +2141,16 @@ const ANALYSIS_DATA = {
       "url": "https://www.regulations.gov/comment/FAA-2026-4558-1355"
     },
     {
-      "id": "FAA-2026-4558-1356",
-      "org": "Rose Acre Farms, Inc.",
-      "date": "2026-07-31",
-      "url": "https://www.regulations.gov/comment/FAA-2026-4558-1356"
-    },
-    {
       "id": "FAA-2026-4558-1328",
       "org": "Star Milling Co.",
       "date": "2026-07-31",
       "url": "https://www.regulations.gov/comment/FAA-2026-4558-1328"
+    },
+    {
+      "id": "FAA-2026-4558-1356",
+      "org": "Rose Acre Farms, Inc.",
+      "date": "2026-07-31",
+      "url": "https://www.regulations.gov/comment/FAA-2026-4558-1356"
     },
     {
       "id": "FAA-2026-4558-1450",
@@ -2684,7 +2684,7 @@ const ANALYSIS_DATA = {
   "takeaways": [
     {
       "title": "The volume is a labor write-in campaign, not 2209 endorsement",
-      "body": "About 22% of comments (369 of 1669) are railroad workers (SMART-TD members, conductors, engineers, switchmen) protesting their OWN employers' use of drones for crew surveillance and discipline. They 'support restricting drones' but the target is employer 'operational testing,' not the external-threat problem Section 2209 addresses. Treat the raw support count as noise, not signal."
+      "body": "About 22% of comments (368 of 1669) are railroad workers (SMART-TD members, conductors, engineers, switchmen) protesting their OWN employers' use of drones for crew surveillance and discipline. They 'support restricting drones' but the target is employer 'operational testing,' not the external-threat problem Section 2209 addresses. Treat the raw support count as noise, not signal."
     },
     {
       "title": "Genuine 2209 stakeholders split into a predictable map",
